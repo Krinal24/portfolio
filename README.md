@@ -20,3 +20,7 @@ npm run lint
 ## Updating content
 
 Edit the arrays in `src/constants.js`. Certificate images go in `public/certificates/` and are referenced by path from `certificateItems`.
+
+## Credits
+
+- Cursor fluid effect: [Splash Cursor](https://reactbits.dev/animations/splash-cursor) from React Bits by David Haz, used under the MIT + Commons Clause license (notice kept in `src/components/SplashCursor/SplashCursor.jsx`).

@@ -55,11 +55,22 @@ function App() {
     <div className="app">
       {hasFinePointer && (
         <SplashCursor
-          colors={["#c084fc", "#a855f7", "#7e22ce"]}
           rainbow={false}
           size={0.5}
+          force={1}
+          swirl={3}
+          trail={1}
+          clickSplash
+          colorSpeed={1}
+          intensity={1}
+          momentum={1}
+          shading={1}
+          glow={0}
+          quality="high"
+          intro
+          contained={false}
+          colors={["#c084fc", "#a855f7", "#7e22ce"]}
           theme={darkMode ? "dark" : "light"}
-          quality="medium"
           zIndex={900}
         />
       )}
